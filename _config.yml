@@ -1,0 +1,8 @@
+# GitHub Pages (Jekyll) settings
+# Keep helper scripts and Claude notes out of the published site
+exclude:
+  - scripts
+  - CLAUDE.md
+# Jekyll skips dot-folders by default; publish security.txt
+include:
+  - .well-known
